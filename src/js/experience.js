@@ -21,10 +21,10 @@ const experience = [
     company: 'Compass UOL',
     location: { pt: 'São Paulo, SP (remoto)', en: 'São Paulo, Brazil (remote)' },
     description: {
-      pt: 'Scholarship Program na trilha Back-end Development (Spring Boot) for Commerce on AWS, com 400 horas de prática em back-end e serviços de nuvem voltados a e-commerce.',
-      en: 'Scholarship Program on the Back-end Development (Spring Boot) for Commerce on AWS track — 400 hours of hands-on back-end and cloud work for e-commerce.',
+      pt: 'Scholarship Program na trilha Back-end Development (Spring Boot) for Commerce on AWS, com 400 horas de prática em back-end e serviços de nuvem voltados a e-commerce. Desenvolvimento de APIs REST com autenticação JWT e testes em JUnit.',
+      en: 'Scholarship Program on the Back-end Development (Spring Boot) for Commerce on AWS track — 400 hours of hands-on back-end and cloud work for e-commerce. Built REST APIs with JWT authentication and JUnit tests.',
     },
-    tags: ['Java', 'Spring Boot', 'AWS'],
+    tags: ['Java', 'Spring Boot', 'REST', 'JWT', 'AWS'],
   },
   {
     date: { pt: 'jul/2024 — atual', en: 'Jul 2024 — Present' },
@@ -32,10 +32,10 @@ const experience = [
     company: 'Exception Júnior',
     location: 'Marabá, PA',
     description: {
-      pt: 'Desenvolvimento de aplicações full stack, com interfaces e serviços em Next.js, Node.js e Tailwind CSS. Back-end do Conecta Canaã (Smart City de Canaã dos Carajás) e front-end do site do PPMAC (ppmac.com.br).',
-      en: 'Building full stack applications, with interfaces and services in Next.js, Node.js and Tailwind CSS. Back-end of Conecta Canaã (Canaã dos Carajás Smart City) and front-end of the PPMAC website (ppmac.com.br).',
+      pt: 'Desenvolvimento de aplicações full stack, com interfaces e serviços em React, Next.js, Node.js e Tailwind CSS. Back-end do Conecta Canaã (Smart City de Canaã dos Carajás), com APIs REST e autenticação JWT, e front-end do site do PPMAC (ppmac.com.br).',
+      en: 'Building full stack applications, with interfaces and services in React, Next.js, Node.js and Tailwind CSS. Back-end of Conecta Canaã (Canaã dos Carajás Smart City), with REST APIs and JWT authentication, and front-end of the PPMAC website (ppmac.com.br).',
     },
-    tags: ['TypeScript', 'Next.js', 'Node.js', 'Go', 'Java'],
+    tags: ['TypeScript', 'React', 'Next.js', 'Node.js', 'REST', 'JWT', 'Go', 'Java'],
     current: true,
   },
   {

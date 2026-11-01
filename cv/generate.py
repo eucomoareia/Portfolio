@@ -54,7 +54,7 @@ headline_st = ParagraphStyle("headline", fontName=F["semi"], fontSize=11.5, lead
 contact_st = ParagraphStyle("contact", fontName=F["reg"], fontSize=9.4, leading=14, textColor=MUTED)
 body = ParagraphStyle("body", fontName=F["reg"], fontSize=9.4, leading=13, textColor=INK)
 sub = ParagraphStyle("sub", fontName=F["ital"], fontSize=8.8, leading=12, textColor=MUTED)
-bullet = ParagraphStyle("bullet", parent=body, leftIndent=11, bulletIndent=1, spaceAfter=1.5)
+bullet = ParagraphStyle("bullet", parent=body, leftIndent=11, bulletIndent=1, spaceAfter=1)
 
 
 class Heading(Flowable):
@@ -113,7 +113,7 @@ def entry(title, when, subtitle=None, bullets=()):
         items.append(Paragraph(subtitle, sub))
     for b in bullets:
         items.append(Paragraph(b, bullet, bulletText="•"))
-    items.append(Spacer(1, 5.5))
+    items.append(Spacer(1, 4.5))
     return KeepTogether(items)
 
 
@@ -134,24 +134,27 @@ PT = dict(
     summary=("Desenvolvedor Full Stack na Exception Júnior, com passagem pela Compass UOL como estagiário de "
              "desenvolvimento. Cursando Bacharelado em Sistemas de Informação na Universidade Federal do Sul e "
              "Sudeste do Pará (conclusão prevista para janeiro de 2027). Experiência prática em HTML, CSS, "
-             "JavaScript, TypeScript, Java, Go, Next.js, Node.js e Tailwind CSS. Desenvolvo projetos próprios em "
-             "Flutter, Rust e Godot, e tenho certificações em back-end com Spring Boot, nuvem (AWS) e Swift."),
+             "JavaScript, TypeScript, Java, Go, React, Next.js, Node.js e Tailwind CSS, com APIs REST, autenticação "
+             "JWT e PostgreSQL. Desenvolvo projetos próprios em "
+             "Flutter, Rust e Godot, e tenho certificações em back-end com Spring Boot, nuvem (AWS) e Swift. "
+             "Disponível para CLT em tempo integral."),
     edu=[("Bacharelado em Sistemas de Informação", "Conclusão prevista: jan. 2027",
           "Universidade Federal do Sul e Sudeste do Pará (Unifesspa)", [])],
     exp=[
         ("Desenvolvedor Full Stack · Exception Júnior", "jul. 2024 – atual",
          "Meio período · Marabá, PA (remoto)",
          ["Desenvolvimento de aplicações full stack com HTML, CSS, JavaScript, TypeScript, Java e Go, com "
-          "interfaces e serviços em Next.js, Node.js e Tailwind CSS.",
+          "interfaces e serviços em React, Next.js, Node.js e Tailwind CSS.",
           "Back-end do Conecta Canaã, plataforma web com área autenticada do projeto Smart City de Canaã dos "
-          "Carajás (PA).",
-          "Front-end do site do PPMAC (Next.js, Tailwind CSS), Observatório de Políticas Públicas de Mitigação e "
+          "Carajás (PA): construção das APIs REST e autenticação via JWT.",
+          "Front-end do site do PPMAC (React, Next.js, Tailwind CSS), Observatório de Políticas Públicas de Mitigação e "
           "Adaptação Climática na Amazônia (Unifesspa), com notícias, publicações, coluna de artigos e pesquisa "
           "de campo. " + link("https://ppmac.com.br", "ppmac.com.br")]),
         ("Estagiário de Desenvolvimento · Compass UOL", "mai. 2024 – out. 2024",
          "Estágio · São Paulo, SP (remoto)",
          ["Scholarship Program: trilha Back-end Development (Spring Boot) for Commerce on AWS, 400 horas, "
-          "concluída com sucesso.",
+          "concluída com sucesso. Desenvolvimento de APIs REST com Spring Boot e autenticação JWT, com testes "
+          "automatizados em JUnit.",
           "Certificações Gen AI Technical Certification e AI-Assisted Certified Professional."]),
         ("Aluno Auxiliar de Escritório (Aprendiz) · Grupo FASA", "mai. 2023 – mai. 2024",
          "São Domingos do Araguaia, PA",
@@ -172,8 +175,8 @@ PT = dict(
          ["Editor de vídeo desktop no estilo do DaVinci Resolve: Media Pool, timeline com várias faixas de vídeo "
           "e áudio, keyframes, Inspector, waveform e exportação em MP4 (H.264 + AAC).",
           "Formato de projeto próprio com autosave e recuperação, painéis reorganizáveis e atalhos editáveis. "
-          "Pacotes para Windows e macOS gerados por GitHub Actions. Parte da suíte Slate, desenvolvida sozinha, "
-          "com mais de 140 testes automatizados."]),
+          "Pacotes para Windows e macOS gerados por CI/CD no GitHub Actions. Parte da suíte Slate, desenvolvida "
+          "sozinha, com mais de 140 testes automatizados (cargo test)."]),
         ("Echo — gravador e editor de voz em Rust", "out. 2026 – atual", "Rust · egui · FFmpeg · Whisper",
          ["Gravador e editor de voz desktop no estilo do Audacity: gravação em mono ou estéreo com overdub, "
           "edição por clipes e envelope de volume.",
@@ -206,8 +209,11 @@ PT = dict(
     ],
     skills=[
         ("Linguagens", "HTML, CSS, JavaScript, TypeScript, Java, Go, Rust, Dart, Swift, GDScript, Python, SQL"),
-        ("Frameworks e ferramentas", "Next.js, Node.js, Tailwind CSS, Spring Boot, Flutter, egui, FFmpeg, Supabase, "
-                                     "Godot, Git, GitHub, GitLab"),
+        ("Frameworks e bibliotecas", "React, Next.js, Node.js, Tailwind CSS, Spring Boot, Flutter, egui, FFmpeg, "
+                                     "Godot"),
+        ("Back-end e dados", "APIs REST (criação e consumo), autenticação JWT, PostgreSQL (Supabase), SQL"),
+        ("DevOps e qualidade", "Docker (acadêmico), Linux (uso diário), Git, GitHub, GitLab, CI/CD (GitHub Actions), "
+                               "Cloudflare Pages, testes (JUnit, Jest/Vitest, cargo test)"),
         ("Nuvem e infraestrutura", "AWS (EC2, S3, CloudFront), administração de redes, montagem e manutenção de "
                                    "computadores, segurança da informação"),
         ("Práticas", "Programação orientada a objetos, UML, metodologias ágeis (Scrum, Kanban, XP)"),
@@ -226,25 +232,27 @@ EN = dict(
     summary=("Full Stack Developer at Exception Júnior, previously a Development Intern at Compass UOL. "
              "Bachelor's student in Information Systems at the Federal University of Southern and Southeastern "
              "Pará (Unifesspa), expected to graduate in January 2027. Hands-on experience with HTML, CSS, "
-             "JavaScript, TypeScript, Java, Go, Next.js, Node.js and Tailwind CSS. I build personal projects in "
+             "JavaScript, TypeScript, Java, Go, React, Next.js, Node.js and Tailwind CSS, with REST APIs, JWT "
+             "authentication and PostgreSQL. I build personal projects in "
              "Flutter, Rust and Godot, and hold certifications in back-end development with Spring Boot, cloud "
-             "(AWS) and Swift."),
+             "(AWS) and Swift. Available for full-time employment."),
     edu=[("Bachelor's Degree in Information Systems", "Expected: Jan 2027",
           "Federal University of Southern and Southeastern Pará (Unifesspa)", [])],
     exp=[
         ("Full Stack Developer · Exception Júnior", "Jul 2024 – Present",
          "Part-time · Marabá, PA, Brazil (remote)",
          ["Full stack application development with HTML, CSS, JavaScript, TypeScript, Java and Go, building "
-          "interfaces and services in Next.js, Node.js and Tailwind CSS.",
+          "interfaces and services in React, Next.js, Node.js and Tailwind CSS.",
           "Back-end of Conecta Canaã, a web platform with an authenticated area for the Smart City project of "
-          "Canaã dos Carajás (PA).",
-          "Front-end of the PPMAC website (Next.js, Tailwind CSS), the Observatory of Public Policies for Climate "
+          "Canaã dos Carajás (PA): built the REST APIs and JWT authentication.",
+          "Front-end of the PPMAC website (React, Next.js, Tailwind CSS), the Observatory of Public Policies for Climate "
           "Mitigation and Adaptation in the Amazon (Unifesspa), with news, publications, an articles column and "
           "field research. " + link("https://ppmac.com.br", "ppmac.com.br")]),
         ("Development Intern · Compass UOL", "May 2024 – Oct 2024",
          "Internship · São Paulo, SP, Brazil (remote)",
          ["Scholarship Program: Back-end Development (Spring Boot) for Commerce on AWS track, 400 hours, "
-          "completed successfully.",
+          "completed successfully. Built REST APIs with Spring Boot and JWT authentication, with automated tests "
+          "in JUnit.",
           "Gen AI Technical Certification and AI-Assisted Certified Professional."]),
         ("Office Assistant (Apprentice) · Grupo FASA", "May 2023 – May 2024",
          "São Domingos do Araguaia, PA, Brazil",
@@ -265,8 +273,8 @@ EN = dict(
          ["Desktop video editor in the style of DaVinci Resolve: Media Pool, multi-track video and audio "
           "timeline, keyframes, Inspector, waveform and MP4 export (H.264 + AAC).",
           "Own project format with autosave and recovery, rearrangeable panels and editable shortcuts. Windows "
-          "and macOS packages built with GitHub Actions. Part of the Slate suite, built solo, with 140+ "
-          "automated tests."]),
+          "and macOS packages built through CI/CD on GitHub Actions. Part of the Slate suite, built solo, with "
+          "140+ automated tests (cargo test)."]),
         ("Echo — voice recorder and editor in Rust", "Oct 2026 – Present", "Rust · egui · FFmpeg · Whisper",
          ["Desktop voice recorder and editor in the style of Audacity: mono or stereo recording with overdub, "
           "clip-based editing and volume envelope.",
@@ -300,8 +308,11 @@ EN = dict(
     ],
     skills=[
         ("Languages", "HTML, CSS, JavaScript, TypeScript, Java, Go, Rust, Dart, Swift, GDScript, Python, SQL"),
-        ("Frameworks and tools", "Next.js, Node.js, Tailwind CSS, Spring Boot, Flutter, egui, FFmpeg, Supabase, "
-                                 "Godot, Git, GitHub, GitLab"),
+        ("Frameworks and libraries", "React, Next.js, Node.js, Tailwind CSS, Spring Boot, Flutter, egui, FFmpeg, "
+                                     "Godot"),
+        ("Back-end and data", "REST APIs (design and consumption), JWT authentication, PostgreSQL (Supabase), SQL"),
+        ("DevOps and quality", "Docker (academic), Linux (daily use), Git, GitHub, GitLab, CI/CD (GitHub Actions), "
+                               "Cloudflare Pages, testing (JUnit, Jest/Vitest, cargo test)"),
         ("Cloud and infrastructure", "AWS (EC2, S3, CloudFront), network administration, computer assembly and "
                                      "maintenance, information security"),
         ("Practices", "Object-oriented programming, UML, agile methodologies (Scrum, Kanban, XP)"),
@@ -354,7 +365,7 @@ def build(L):
 
     out = os.path.join(OUT_DIR, L["out"])
     doc = SimpleDocTemplate(out, pagesize=A4, leftMargin=1.9 * cm, rightMargin=1.9 * cm,
-                            topMargin=1.4 * cm, bottomMargin=1.3 * cm, title=L["title"],
+                            topMargin=1.25 * cm, bottomMargin=1.15 * cm, title=L["title"],
                             author="Luís Otávio de Siqueira Pimentel", subject=L["title"],
                             keywords="Full Stack Developer, Java, Spring Boot, Rust, Flutter, AWS")
     doc.build(S)
