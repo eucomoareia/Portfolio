@@ -6,7 +6,7 @@ import { observeReveal } from './reveal.js';
 const experience = [
   {
     date: { pt: 'mai/2023 — mai/2024', en: 'May 2023 — May 2024' },
-    role: { pt: 'Aluno Auxiliar de Escritório', en: 'Office Assistant (Student)' },
+    role: { pt: 'Aluno Auxiliar de Escritório (Aprendiz)', en: 'Office Assistant (Apprentice)' },
     company: 'Grupo FASA',
     location: 'São Domingos do Araguaia, PA',
     description: {

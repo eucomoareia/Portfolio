@@ -5,7 +5,7 @@ const translations = {
     'nav.projects': 'Projetos',
     'nav.experience': 'Experiência',
 
-    'about.status': 'Em busca de estágio ou primeiro emprego',
+    'about.status': 'Disponível para CLT em tempo integral',
     'about.greeting': 'Olá, eu sou o',
     'about.roles': ['Desenvolvedor Full Stack', 'Estudante de Sistemas de Informação', 'Game dev nas horas vagas', 'Curioso por hardware'],
     'about.p1':
@@ -27,7 +27,7 @@ const translations = {
     'experience.subtitle': 'O caminho que me trouxe até aqui.',
     'experience.now': 'Atual',
     'experience.next_title': 'Próximo capítulo',
-    'experience.next_desc': 'Em busca de estágio ou primeiro emprego em desenvolvimento de software. Bora conversar?',
+    'experience.next_desc': 'Disponível para CLT em tempo integral em desenvolvimento de software. Bora conversar?',
 
     'footer.top': 'Voltar ao topo ↑',
   },
@@ -36,7 +36,7 @@ const translations = {
     'nav.projects': 'Projects',
     'nav.experience': 'Experience',
 
-    'about.status': 'Open to internships & first job',
+    'about.status': 'Available for full-time work',
     'about.greeting': "Hi, I'm",
     'about.roles': ['Full Stack Developer', 'Information Systems Student', 'Indie game dev', 'Hardware tinkerer'],
     'about.p1':
@@ -58,7 +58,7 @@ const translations = {
     'experience.subtitle': 'The road that brought me here.',
     'experience.now': 'Current',
     'experience.next_title': 'Next chapter',
-    'experience.next_desc': "Looking for an internship or first job in software development. Let's talk?",
+    'experience.next_desc': "Available for full-time work in software development. Let's talk?",
 
     'footer.top': 'Back to top ↑',
   },

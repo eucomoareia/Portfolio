@@ -80,7 +80,7 @@ const projects = [
     image: 'https://ppmac.com.br/assets/Logo-DVWhmIZw.svg',
     logo: true,
     logoBg: 'bg-white',
-    tags: ['Next.js', 'JavaScript', 'Tailwind'],
+    tags: ['React', 'Next.js', 'JavaScript', 'Tailwind'],
     links: [{ label: 'ppmac.com.br', href: 'https://ppmac.com.br' }],
   },
   {
