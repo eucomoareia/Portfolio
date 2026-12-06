@@ -6,6 +6,61 @@ import { observeReveal } from './reveal.js';
 // `logo`: mostra a imagem inteira e centrada sobre a cor `logoBg` (para ícones e logotipos).
 const projects = [
   {
+    title: 'clipr',
+    period: { pt: '2026 — Atual', en: '2026 — Present' },
+    description: {
+      pt: 'Replay de jogos no estilo do ShadowPlay para GNOME no Wayland com placa NVIDIA. Guarda os últimos minutos da tela na memória e salva em MP4 com um atalho. Captura e codificação rodam na GPU (dmabuf + NVENC), com áudio do sistema e do microfone, galeria, player com corte e mixer por app.',
+      en: 'ShadowPlay-style game replay for GNOME on Wayland with an NVIDIA card. Keeps the last few minutes of the screen in memory and saves them as MP4 with a hotkey. Capture and encoding run on the GPU (dmabuf + NVENC), with system and mic audio, a gallery, a player with trimming and a per-app mixer.',
+    },
+    image: 'images/clipr-icon.svg',
+    logo: true,
+    logoBg: 'bg-pastel-sky',
+    tags: ['Rust', 'egui', 'FFmpeg'],
+    links: [{ label: 'GitHub', href: 'https://github.com/eucomoareia/clipr' }],
+  },
+  {
+    title: 'Animal Folk',
+    period: { pt: '2026 — Atual', en: '2026 — Present' },
+    description: {
+      pt: 'Jogo cozy de ilha para a Steam, com multiplayer online de até 12 jogadores. Um poema gera a ilha, moradores chegam de barco e você pesca, caça insetos, escava relíquias, planta, decora e remodela o terreno, num relógio compartilhado entre todas as ilhas. Em desenvolvimento.',
+      en: 'Cozy island game for Steam, with online multiplayer for up to 12 players. A poem generates the island, residents arrive by boat, and you fish, catch insects, dig up relics, plant, decorate and reshape the ground, on a clock shared by every island. In development.',
+    },
+    image: 'images/animal-folk-icon.png',
+    logo: true,
+    logoBg: 'bg-pastel-butter',
+    tags: ['Godot', 'GDScript'],
+    links: [],
+  },
+  {
+    title: 'Chessy',
+    period: '2026',
+    description: {
+      pt: 'Análise de partidas de xadrez no navegador, com um treinador que fala. Busca sua última partida no Chess.com ou Lichess, analisa cada lance com o Stockfish em WebAssembly, classifica os lances e explica tudo com uma voz de IA que roda localmente.',
+      en: 'In-browser chess game review with a talking coach. Loads your latest Chess.com or Lichess game, analyzes every move with Stockfish in WebAssembly, classifies the moves and explains them with an AI voice that runs locally.',
+    },
+    image: 'images/chessy-icon.svg',
+    logo: true,
+    logoBg: 'bg-pastel-mint',
+    tags: ['JavaScript', 'WebAssembly'],
+    links: [
+      { label: 'Site', href: 'https://eucomoareia.github.io/chessy/' },
+      { label: 'GitHub', href: 'https://github.com/eucomoareia/chessy' },
+    ],
+  },
+  {
+    title: 'Caçamba Aonde?',
+    period: '2026',
+    description: {
+      pt: 'PWA para uma locadora de caçambas controlar onde está cada uma: cadastro, aluguéis com foto e GPS, mapa, agenda de entregas e coletas e alertas de atraso. Funciona offline, com os dados no próprio celular.',
+      en: 'PWA for a dumpster rental company to track where each dumpster is: inventory, rentals with photo and GPS, a map, a delivery and pickup schedule and overdue alerts. Works offline, with the data kept on the phone.',
+    },
+    image: 'images/cacamba-aonde.svg',
+    logo: true,
+    logoBg: 'bg-pastel-peach',
+    tags: ['React', 'TypeScript'],
+    links: [],
+  },
+  {
     title: 'Slice',
     period: { pt: '2026 — Atual', en: '2026 — Present' },
     description: {
@@ -77,9 +132,9 @@ const projects = [
       pt: 'Site do Observatório de Políticas Públicas de Mitigação e Adaptação Climática na Amazônia, com páginas de notícias, formulários de contato e seção sobre o projeto.',
       en: 'Website for the Observatory of Public Policies on Climate Mitigation and Adaptation in the Amazon, with news pages, contact forms and an about section.',
     },
-    image: 'https://ppmac.com.br/assets/Logo-DVWhmIZw.svg',
+    image: 'images/ppmac-icon.png',
     logo: true,
-    logoBg: 'bg-white',
+    logoBg: 'bg-pastel-lavender',
     tags: ['React', 'Next.js', 'JavaScript', 'Tailwind'],
     links: [{ label: 'ppmac.com.br', href: 'https://ppmac.com.br' }],
   },
@@ -90,8 +145,9 @@ const projects = [
       pt: 'Jogo de Blackjack retrô com partidas rápidas, decisões estratégicas e duelos de alta tensão. Feito sozinho na Godot e publicado na Steam.',
       en: 'Retro-style Blackjack game with quick matches, strategic decisions and high-tension duels. Built solo in Godot and published on Steam.',
     },
-    image:
-      'https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4209090/8f18a8631634efb0c88a2a1c83368ef20463ed06/capsule_616x353.jpg',
+    image: 'images/dead-hand-icon.png',
+    logo: true,
+    logoBg: 'bg-pastel-pink',
     tags: ['Godot', 'GDScript'],
     links: [{ label: 'Steam', href: 'https://store.steampowered.com/app/4209090/Dead_Hand/' }],
   },
@@ -102,7 +158,9 @@ const projects = [
       pt: 'App para combater queimadas em Marabá-PA, com mapa de focos, denúncias, clima em tempo real, guia e sensores. Registrado no INPI e desenvolvido em coautoria com a equipe.',
       en: 'App to fight wildfires in Marabá, Brazil, with a fire map, reports, live weather, a guide and sensors. Registered with INPI (Brazilian IP office) and co-developed with a team.',
     },
-    image: 'images/sosqueimadas.webp',
+    image: 'images/sosqueimadas-icon.svg',
+    logo: true,
+    logoBg: 'bg-pastel-peach',
     tags: ['Swift', 'iOS'],
     links: [],
   },
@@ -142,11 +200,11 @@ function cardHTML(p) {
         p.logo
           ? `<div class="flex aspect-video items-center justify-center overflow-hidden rounded-2xl p-8 ${p.logoBg ?? 'bg-white'}">
               <img src="${escape(p.image)}" alt="${escape(p.title)}" loading="lazy"
-                class="max-h-full max-w-full object-contain drop-shadow-sm transition duration-500 group-hover:scale-105" />
+                class="max-h-full max-w-full object-contain drop-shadow-sm" />
             </div>`
           : `<div class="aspect-video overflow-hidden rounded-2xl">
               <img src="${escape(p.image)}" alt="${escape(p.title)}" loading="lazy"
-                class="h-full w-full object-cover transition duration-500 group-hover:scale-110" />
+                class="h-full w-full object-cover" />
             </div>`
       }
       <div class="flex flex-1 flex-col px-3 pb-3 pt-5">

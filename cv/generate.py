@@ -171,6 +171,17 @@ PT = dict(
           "Formulário em etapas que reaproveita clientes e propriedades já cadastrados e calcula o resultado da "
           "tuberculinização conforme a norma; plano Premium com pagamento via Pix. "
           + link("https://atestavet.com.br", "atestavet.com.br")]),
+        ("clipr — replay de jogos para Linux", "dez. 2026 – atual", "Rust · egui · FFmpeg · PipeWire",
+         ["Replay no estilo do ShadowPlay para GNOME no Wayland com placa NVIDIA: guarda os últimos minutos da "
+          "tela na memória e salva em MP4 com um atalho.",
+          "Captura e codificação na GPU (dmabuf + NVENC, H.264, HEVC ou AV1), áudio do sistema e do microfone, "
+          "overlay com galeria, player com corte em keyframe e mixer por app. Desenvolvido sozinho. "
+          + link("https://github.com/eucomoareia/clipr", "GitHub")]),
+        ("Animal Folk — jogo cozy de ilha para a Steam", "nov. 2026 – atual", "Godot · GDScript · Steamworks",
+         ["Jogo de ilha com multiplayer online de até 12 jogadores (Steam), em desenvolvimento para Windows e "
+          "Linux, com teclado e mouse ou controle.",
+          "Ilha gerada a partir das respostas de um poema, relógio compartilhado entre todas as ilhas, pesca, "
+          "insetos, escavação, plantio, decoração e edição do terreno. Desenvolvido sozinho."]),
         ("Slice — editor de vídeo em Rust", "out. 2026 – atual", "Rust · egui · FFmpeg · GitHub Actions",
          ["Editor de vídeo desktop no estilo do DaVinci Resolve: Media Pool, timeline com várias faixas de vídeo "
           "e áudio, keyframes, Inspector, waveform e exportação em MP4 (H.264 + AAC).",
@@ -182,6 +193,13 @@ PT = dict(
           "edição por clipes e envelope de volume.",
           "Dezenas de efeitos (melhorar voz, redução de ruído, equalizador, compressor, de-esser), edição pela "
           "transcrição e teleprompter; exporta com loudness ajustado ao YouTube. Parte da suíte Slate."]),
+        ("Chessy — análise de partidas de xadrez", "nov. 2026", "JavaScript · WebAssembly · Stockfish",
+         ["Análise no navegador da última partida do Chess.com ou Lichess com Stockfish em WebAssembly, "
+          "classificação dos lances, precisão e gráfico de avaliação, e um treinador com voz de IA que roda "
+          "localmente. " + link("https://eucomoareia.github.io/chessy/", "eucomoareia.github.io/chessy")]),
+        ("Caçamba Aonde? — controle de caçambas alugadas", "nov. 2026", "React · TypeScript · PWA · Leaflet",
+         ["PWA para uma locadora de caçambas: cadastro, aluguéis com foto e GPS, mapa, agenda de entregas e "
+          "coletas e alertas de atraso, funcionando offline com os dados no celular (IndexedDB)."]),
         ("Dead Hand — jogo de Blackjack na Steam", "nov. 2025 – jan. 2026", "Godot · GDScript",
          ["Jogo de Blackjack retrô com três oponentes e PvP online em tempo real, lançado na Steam em "
           "22/01/2026, com interface em seis idiomas. Desenvolvido sozinho. "
@@ -210,7 +228,7 @@ PT = dict(
     skills=[
         ("Linguagens", "HTML, CSS, JavaScript, TypeScript, Java, Go, Rust, Dart, Swift, GDScript, Python, SQL"),
         ("Frameworks e bibliotecas", "React, Next.js, Node.js, Tailwind CSS, Spring Boot, Flutter, egui, FFmpeg, "
-                                     "Godot"),
+                                     "Godot, WebAssembly"),
         ("Back-end e dados", "APIs REST (criação e consumo), autenticação JWT, PostgreSQL (Supabase), SQL"),
         ("DevOps e qualidade", "Docker (acadêmico), Linux (uso diário), Git, GitHub, GitLab, CI/CD (GitHub Actions), "
                                "Cloudflare Pages, testes (JUnit, Jest/Vitest, cargo test)"),
@@ -269,6 +287,17 @@ EN = dict(
           "Multi-step form that reuses saved clients and properties and automatically calculates the tuberculin "
           "test result according to the regulation; Premium plan with Pix payments. "
           + link("https://atestavet.com.br", "atestavet.com.br")]),
+        ("clipr — game replay for Linux", "Dec 2026 – Present", "Rust · egui · FFmpeg · PipeWire",
+         ["ShadowPlay-style replay for GNOME on Wayland with an NVIDIA card: keeps the last few minutes of the "
+          "screen in memory and saves them as MP4 with a hotkey.",
+          "GPU capture and encoding (dmabuf + NVENC, H.264, HEVC or AV1), system and mic audio, an overlay with "
+          "a gallery, a player with keyframe trimming and a per-app mixer. Built solo. "
+          + link("https://github.com/eucomoareia/clipr", "GitHub")]),
+        ("Animal Folk — cozy island game for Steam", "Nov 2026 – Present", "Godot · GDScript · Steamworks",
+         ["Island game with online multiplayer for up to 12 players (Steam), in development for Windows and "
+          "Linux, with keyboard and mouse or a controller.",
+          "Island generated from the answers to a poem, a clock shared by every island, fishing, insects, "
+          "digging, planting, decorating and terrain editing. Built solo."]),
         ("Slice — video editor in Rust", "Oct 2026 – Present", "Rust · egui · FFmpeg · GitHub Actions",
          ["Desktop video editor in the style of DaVinci Resolve: Media Pool, multi-track video and audio "
           "timeline, keyframes, Inspector, waveform and MP4 export (H.264 + AAC).",
@@ -281,6 +310,13 @@ EN = dict(
           "Dozens of effects (voice enhancement, noise reduction, equalizer, compressor, de-esser), "
           "transcript-based editing and teleprompter; exports with loudness adjusted for YouTube. Part of the "
           "Slate suite."]),
+        ("Chessy — chess game review", "Nov 2026", "JavaScript · WebAssembly · Stockfish",
+         ["In-browser review of your latest Chess.com or Lichess game with Stockfish in WebAssembly: move "
+          "classification, accuracy, an evaluation graph and a coach with an AI voice that runs locally. "
+          + link("https://eucomoareia.github.io/chessy/", "eucomoareia.github.io/chessy")]),
+        ("Caçamba Aonde? — dumpster rental tracking", "Nov 2026", "React · TypeScript · PWA · Leaflet",
+         ["PWA for a dumpster rental company: inventory, rentals with photo and GPS, a map, a delivery and pickup "
+          "schedule and overdue alerts, working offline with the data on the phone (IndexedDB)."]),
         ("Dead Hand — Blackjack game on Steam", "Nov 2025 – Jan 2026", "Godot · GDScript",
          ["Retro-style Blackjack game with three opponents and real-time online PvP, released on Steam on "
           "Jan 22, 2026, with an interface in six languages. Built solo. "
@@ -309,7 +345,7 @@ EN = dict(
     skills=[
         ("Languages", "HTML, CSS, JavaScript, TypeScript, Java, Go, Rust, Dart, Swift, GDScript, Python, SQL"),
         ("Frameworks and libraries", "React, Next.js, Node.js, Tailwind CSS, Spring Boot, Flutter, egui, FFmpeg, "
-                                     "Godot"),
+                                     "Godot, WebAssembly"),
         ("Back-end and data", "REST APIs (design and consumption), JWT authentication, PostgreSQL (Supabase), SQL"),
         ("DevOps and quality", "Docker (academic), Linux (daily use), Git, GitHub, GitLab, CI/CD (GitHub Actions), "
                                "Cloudflare Pages, testing (JUnit, Jest/Vitest, cargo test)"),
